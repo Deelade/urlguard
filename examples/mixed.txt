@@ -1,0 +1,6 @@
+# Mixed batch: benign links next to a few suspicious ones
+https://github.com/Deelade/urlguard
+https://bit.ly/3xYzAb
+https://example.com:8080/status
+http://example.zip/update
+https://example.com/report.pdf.exe

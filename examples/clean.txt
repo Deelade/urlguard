@@ -1,0 +1,5 @@
+# Public sites used to check that normal links stay quiet
+https://github.com/Deelade/leakguard
+https://docs.python.org/3/library/urllib.parse.html
+https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+https://www.bbc.co.uk/news/technology

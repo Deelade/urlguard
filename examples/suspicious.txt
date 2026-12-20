@@ -1,0 +1,6 @@
+# Phishing-style URLs to inspect without opening them
+http://paypal-secure-login.verify-account.top/signin?redirect=wallet
+https://user@192.168.10.25:8080/download/invoice.pdf.exe
+https://xn--pypal-4ve.com/account/update
+https://bit.ly/3AbCdEf
+https://cdn-files.a1b2c3d4e5.xyz/update/installer.msi
